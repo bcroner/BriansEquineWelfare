@@ -2,6 +2,7 @@
  "tier": "$10.0K",
  "revision": "0.1",
  "priced_on": "2026-12-23",
+ "ceiling_per": "pair of horses, odd horse rounds up",
  "ceiling_usd": 10000,
  "monthly_fraction": 0.3333333333,
  "sales_tax": 0.08,

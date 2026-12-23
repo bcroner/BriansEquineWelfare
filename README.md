@@ -2,7 +2,7 @@
 Standards and Technologies for the humane treatment of horses so that they may fully enjoy the benefits of serving us as our ride companions on trips like to Alaska to go salmon river fishing.
 
 
-Same price levels as [SophiesBakeries](https://github.com/bcroner/SophiesBakeries): $10.0K, $1.00M, $100M, $10.0B and $1.00T upfront, plus one third of that each month. Every level meets the same welfare standard.
+Same price levels as [SophiesBakeries](https://github.com/bcroner/SophiesBakeries): $10.0K, $1.00M, $100M, $10.0B and $1.00T upfront, plus one third of that each month. The $10.0K level is priced per pair of horses. Every level meets the same welfare standard.
 
 ## Specification
 

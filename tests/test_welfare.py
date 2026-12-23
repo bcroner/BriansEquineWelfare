@@ -31,7 +31,10 @@ class T(unittest.TestCase):
     def test_single_horse_config_fails(self):
         c = copy.deepcopy(w.C); c["horses"].pop(); self.has(make_trips.build(c)["trip-alaska-road.json"], "alone")
     def test_costs_scale_with_herd(self):
-        d = w.load("tier-10k.json"); self.assertLess(w.budget(d,4,4)["margin"], 0); self.assertGreater(w.budget(d,2,2)["margin"], 0)
+        d = w.load("tier-10k.json"); self.assertGreater(w.budget(d,4,4)["total"], w.budget(d,2,2)["total"])
+    def test_price_is_per_pair(self):
+        d = w.load("tier-10k.json"); self.assertEqual([w.budget(d,n,n)["ceiling"] for n in (2,3,4,5)], [10000,20000,20000,30000])
+        for n in range(2,21): b = w.budget(d,n,n); self.assertGreaterEqual(b["margin"], 0); self.assertGreater(b["travel_fund"], 0)
     def test_upper_tiers_sum(self):
         for k, t in w.load("tiers.json").items():
             if k[0] != "_": self.assertEqual(sum(y for _,y in t["lines"]), t["ceiling"])

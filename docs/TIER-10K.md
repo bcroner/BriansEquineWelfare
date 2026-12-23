@@ -1,6 +1,6 @@
 # The $10.0K level, version 0.1
 
-Two horses and two riders, properly fitted, trained and equipped. **You own what touches the horse and rent the trailer.**
+**$10.0K per pair of horses.** Two horses and two riders, properly fitted, trained and equipped. **You own what touches the horse and rent the trailer.**
 
 | | |
 |---|---|
@@ -14,15 +14,15 @@ Prices are **allowances, not quotes**. Change them in [`data/tier-10k.json`](../
 
 ## Other herd sizes
 
-Set your herd in [`data/config.json`](../data/config.json). With everyone riding:
+**The price is per pair of horses**, and an odd horse counts as a pair. Set your herd in [`data/config.json`](../data/config.json). With everyone riding, every size fits:
 
-| Horses | Upfront | Monthly keep | Fits $10.0K and $3,333? |
-|---|---|---|---|
-| **2** | **$9,979** | **$2,408** | **Yes** |
-| 3 | $12,982 | $3,583 | No |
-| 4 | $18,868 | $4,797 | No |
-| 6 | $27,756 | $7,186 | No |
-| 8 | $36,644 | $9,574 | No |
+| Horses | Ceiling | Upfront | Monthly ceiling | Monthly keep | Left for travel |
+|---|---|---|---|---|---|
+| 2 | $10,000 | $9,979 | $3,333 | $2,408 | $925 |
+| 3 | $20,000 | $12,982 | $6,667 | $3,583 | $3,084 |
+| 4 | $20,000 | $18,868 | $6,667 | $4,797 | $1,870 |
+| 6 | $30,000 | $27,756 | $10,000 | $7,186 | $2,814 |
+| 8 | $40,000 | $36,644 | $13,333 | $9,574 | $3,759 |
 
 One horse is refused: no horse travels alone. An odd horse rides with a pair in a three-horse trailer, which rents for more than the allowance here.
 

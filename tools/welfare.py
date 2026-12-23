@@ -80,6 +80,10 @@ def trailers(n):
     """Two horses to a trailer; an odd horse joins a pair in a three-horse trailer, never alone."""
     return max(1, n//2)
 
+def pairs(n):
+    """The price is per pair of horses; an odd horse counts as a pair."""
+    return math.ceil(n/2)
+
 def budget(d, n=None, riders=None):
     """Costs for n horses. Horses themselves are never included."""
     n = n or len(C["horses"]); riders = riders if riders is not None else sum(h.get("rider_kg") is not None for h in C["horses"])
@@ -87,8 +91,8 @@ def budget(d, n=None, riders=None):
     k = {"horse": n, "rider": riders, "trailer": trailers(n), "group": 1, "trailer-day": trailers(n)*days, "horse-day": n*days, "horse-night": n*(days-1), "trailer-gallon": trailers(n)*miles/10}
     rows = [(q*k[per]*p, life) for _,_,q,p,life,per in d["items"]]; sub = sum(c for c,_ in rows); up = sub*(1+d["sales_tax"])
     m = {a: k[per]*p for a,per,p in d["monthly"]}; m["Replacement reserve"] = sum(c/l for c,l in rows)*(1+d["sales_tax"])/12
-    left = d["ceiling_usd"]*d["monthly_fraction"]-sum(m.values()); trip = sum(k[per]*p for _,per,p in d["alaska_trip_costs"])
-    return {"subtotal": sub, "tax": up-sub, "total": up, "margin": d["ceiling_usd"]-up, "monthly": m, "travel_fund": left, "alaska": trip, "months": trip/left if left > 0 else math.inf}
+    ceiling = d["ceiling_usd"]*pairs(n); left = ceiling*d["monthly_fraction"]-sum(m.values()); trip = sum(k[per]*p for _,per,p in d["alaska_trip_costs"])
+    return {"ceiling": ceiling, "subtotal": sub, "tax": up-sub, "total": up, "margin": ceiling-up, "monthly": m, "travel_fund": left, "alaska": trip, "months": trip/left if left > 0 else math.inf}
 
 def show(name, bad): print(f"  {'PASS' if not bad else 'FAIL'}  {name}"); [print("          "+b) for b in bad[:6]]; return bool(bad)
 
@@ -112,7 +116,7 @@ def main(a):
         t = load(f); bad, log = check_trip(t); show(f"{t['name']}: {log[0][0]} to {log[-1][0]}, {len(log)} days, {sum(l[3] or 0 for l in log if l[1]=='haul')} haul miles, {sum(l[4] for l in log):.0f} h confined", bad); fail |= bool(bad) == bool(ok)
     print("PACK HORSES for 2 riders, 3 nights, 30 kg camp: 5 kg feed a day:", pack_horses(2,3,30,5), "; 10 kg:", pack_horses(2,3,30,10))
     b = budget(load("tier-10k.json")); print(f"TIER $10.0K for {len(C['horses'])} horses, not including the horses"); [print(f"  {k}: {y:,.2f}") for k,y in b.items() if k != "monthly"]; [print(f"    {k}: {y:,.2f}") for k,y in b["monthly"].items()]; fail |= b["margin"] < 0 or b["travel_fund"] < 0
-    print("  by herd size, everyone riding:"); [print(f"    {n} horses: upfront {y['total']:,.0f}, monthly keep {sum(y['monthly'].values()):,.0f}") for n in (2,3,4,6,8) for y in [budget(load("tier-10k.json"), n, n)]]
+    print("  by herd size, everyone riding:"); [print(f"    {n} horses: ceiling {y['ceiling']:,}, upfront {y['total']:,.0f}, monthly limit {y['ceiling']/3:,.0f}, monthly keep {sum(y['monthly'].values()):,.0f}") for n in (2,3,4,6,8) for y in [budget(load("tier-10k.json"), n, n)]]
     for k, t in load("tiers.json").items():
         if k[0] != "_": s = sum(y for _,y in t["lines"]); print(f"{k}: allocated {s:,}"); fail |= s != t["ceiling"]
     return int(fail)

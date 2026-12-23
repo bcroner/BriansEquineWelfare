@@ -27,7 +27,7 @@ Stall checks, rider loads, trip dates, papers and costs all follow. The values s
 | Rule | Meaning |
 |---|---|
 | Same welfare everywhere **[proposed]** | Money buys range and numbers, never an exception for a horse. |
-| Upfront ceiling | The level's price, including sales tax. **Buying the horses is not included.** |
+| Upfront ceiling | The level's price, including sales tax. **Buying the horses is not included.** The $10.0K level is priced per pair, and an odd horse counts as a pair. |
 | Monthly ceiling | One third of it: keep, vet care, travel, staff, equipment and repairs. |
 | Counting unit **[proposed]** | A pair of horses. No horse is planned for alone. |
 | Family | SophiesBakeries models a family of 8. Eight riders fit from the $1.00M level up. |
@@ -38,7 +38,7 @@ Stall checks, rider loads, trip dates, papers and costs all follow. The values s
 
 | Level | Monthly | Who it serves **[proposed]** | Reach |
 |---|---|---|---|
-| **$10.0K** | $3,333 | Your horses; the money covers equipment for 2 horses, 2 riders | Trailheads and checkpoints by rented trailer; Alaska by saving |
+| **$10.0K per pair** | $3,333 per pair | Each 2 horses and 2 riders | Trailheads and checkpoints by rented trailer; Alaska by saving |
 | **$1.00M** | $333,333 | A family of 8, 10 to 12 horses | Any road trip in its own rig, through rides with pack horses, chartered air |
 | **$100M** | $33.3M | A region: thousands of visiting horses a year | 40 checkpoints, trucks, certified air stalls |
 | **$10.0B** | $3.33B | Four continents | Own freighters, horse hotels at airports, ships if trials pass |
@@ -83,11 +83,10 @@ As with the bakeries, the upper three prices only make sense as **programs with 
 
 ## 3. Decisions for the owner
 
-Settled: herd size and home are configurable, and the $10.0K does not include buying horses.
+Settled: herd size and home are configurable, the $10.0K is per pair, and it does not include buying horses.
 
-1. **Herds larger than two:** three horses need about $13,000 of equipment. Should $10.0K be the price per pair, or should larger herds start at the $1.00M level?
-2. **Is Alaska one long summer, or a short trip?** Under about two weeks there, flying the horses or riding local ones is kinder.
-3. **Will you accept "no" from the vet and the horse** as final, at every level? The whole standard rests on it.
+1. **Is Alaska one long summer, or a short trip?** Under about two weeks there, flying the horses or riding local ones is kinder.
+2. **Will you accept "no" from the vet and the horse** as final, at every level? The whole standard rests on it.
 
 ## 4. Road to version 0.2
 
