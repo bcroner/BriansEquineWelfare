@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 860" font-family="Helvetica,Arial,sans-serif" font-size="13" role="img"><title>BEW-A2 air stall, two horses, 20 ft pallet: plan and side view</title><defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#333"/></marker></defs><rect width="1000" height="860" fill="#fff"/>
+<text x="20.0" y="28.0" text-anchor="start" font-size="17" fill="#222" font-weight="bold">BEW-A2 air stall, two horses, 20 ft pallet: plan and side view</text>
+<text x="20.0" y="50.0" text-anchor="start" font-size="13" fill="#666">Metres. Reference horse 500 kg, 1.60 m at the withers. Concept drawing: not certified, not for manufacture.</text>
+<rect x="90.0" y="110.0" width="660.0" height="276.0" fill="#eef1ee" stroke="#222" stroke-width="5" stroke-dasharray=""/>
+<rect x="94.0" y="114.0" width="136.0" height="268.0" fill="#f7f2e4" stroke="#222" stroke-width="1" stroke-dasharray=""/>
+<text x="162.0" y="240.0" text-anchor="middle" font-size="13" fill="#222">Groom's</text>
+<text x="162.0" y="257.0" text-anchor="middle" font-size="13" fill="#222">aisle</text>
+<rect x="234.0" y="116.0" width="36.0" height="121.2" fill="#e7d777" stroke="#222" stroke-width="1" stroke-dasharray=""/>
+<text x="252.0" y="176.6" text-anchor="middle" font-size="13" fill="#222" transform="rotate(-90 252.0 176.6)">hay</text>
+<ellipse cx="484.3" cy="176.6" rx="103.7" ry="39.0" fill="#c9a27a" stroke="#6b4a2b" stroke-width="1.5"/>
+<ellipse cx="377.8" cy="176.6" rx="40.3" ry="18.7" fill="#c9a27a" stroke="#6b4a2b" stroke-width="1.5"/>
+<ellipse cx="334.6" cy="176.6" rx="34.6" ry="13.3" fill="#c9a27a" stroke="#6b4a2b" stroke-width="1.5"/>
+<rect x="234.0" y="243.2" width="408.0" height="9.6" fill="#9cc3d5" stroke="#222" stroke-width="1" stroke-dasharray=""/>
+<rect x="234.0" y="258.8" width="36.0" height="121.2" fill="#e7d777" stroke="#222" stroke-width="1" stroke-dasharray=""/>
+<text x="252.0" y="319.4" text-anchor="middle" font-size="13" fill="#222" transform="rotate(-90 252.0 319.4)">hay</text>
+<ellipse cx="484.3" cy="319.4" rx="103.7" ry="39.0" fill="#c9a27a" stroke="#6b4a2b" stroke-width="1.5"/>
+<ellipse cx="377.8" cy="319.4" rx="40.3" ry="18.7" fill="#c9a27a" stroke="#6b4a2b" stroke-width="1.5"/>
+<ellipse cx="334.6" cy="319.4" rx="34.6" ry="13.3" fill="#c9a27a" stroke="#6b4a2b" stroke-width="1.5"/>
+<rect x="234.0" y="252.8" width="408.0" height="0.0" fill="#9cc3d5" stroke="#222" stroke-width="1" stroke-dasharray=""/>
+<text x="696.0" y="248.0" text-anchor="middle" font-size="13" fill="#222">Rear aisle</text>
+<line x1="642.0" y1="110.0" x2="642.0" y2="386.0" stroke="#666" stroke-width="3" stroke-dasharray=""/>
+<line x1="234.0" y1="94.0" x2="642.0" y2="94.0" stroke="#333" marker-start="url(#a)" marker-end="url(#a)"/>
+<text x="438.0" y="88.0" text-anchor="middle" font-size="13" fill="#222">stall 3.40</text>
+<line x1="90.0" y1="94.0" x2="234.0" y2="94.0" stroke="#333" marker-start="url(#a)" marker-end="url(#a)"/>
+<text x="162.0" y="88.0" text-anchor="middle" font-size="13" fill="#222">1.20</text>
+<line x1="74.0" y1="110.0" x2="74.0" y2="243.2" stroke="#333" marker-start="url(#a)" marker-end="url(#a)"/>
+<text x="67.0" y="176.6" text-anchor="middle" font-size="13" fill="#222" transform="rotate(-90 67.0 176.6)">1.11</text>
+<line x1="46.0" y1="110.0" x2="46.0" y2="386.0" stroke="#333" marker-start="url(#a)" marker-end="url(#a)"/>
+<text x="39.0" y="248.0" text-anchor="middle" font-size="13" fill="#222" transform="rotate(-90 39.0 248.0)">inside 2.30</text>
+<line x1="642.0" y1="94.0" x2="750.0" y2="94.0" stroke="#333" marker-start="url(#a)" marker-end="url(#a)"/>
+<text x="696.0" y="88.0" text-anchor="middle" font-size="13" fill="#222">0.90</text>
+<rect x="90.0" y="412.0" width="660.0" height="288.0" fill="#fbfcfb" stroke="#222" stroke-width="5" stroke-dasharray=""/>
+<rect x="90.0" y="700.0" width="660.0" height="10.0" fill="#999" stroke="#222" stroke-width="1" stroke-dasharray=""/>
+<line x1="234.0" y1="700.0" x2="234.0" y2="580.0" stroke="#446" stroke-width="5" stroke-dasharray=""/>
+<text x="226.0" y="572.0" text-anchor="middle" font-size="11" fill="#222">breast bar 1.00</text>
+<ellipse cx="484.3" cy="547.6" rx="103.7" ry="39.6" fill="#c9a27a" stroke="#6b4a2b" stroke-width="1.5"/>
+<path d="M404 522 L336 614 L298 678 L314 688 L356 628 L415 568z" fill="#c9a27a" stroke="#6b4a2b" stroke-width="1.5"/>
+<line x1="415.2" y1="580.0" x2="415.2" y2="700.0" stroke="#6b4a2b" stroke-width="7" stroke-dasharray=""/>
+<line x1="435.4" y1="580.0" x2="435.4" y2="700.0" stroke="#6b4a2b" stroke-width="7" stroke-dasharray=""/>
+<line x1="547.7" y1="580.0" x2="547.7" y2="700.0" stroke="#6b4a2b" stroke-width="7" stroke-dasharray=""/>
+<line x1="567.8" y1="580.0" x2="567.8" y2="700.0" stroke="#6b4a2b" stroke-width="7" stroke-dasharray=""/>
+<line x1="234.0" y1="508.0" x2="750.0" y2="508.0" stroke="#b33" stroke-width="1" stroke-dasharray="5 4"/>
+<line x1="628.0" y1="412.0" x2="628.0" y2="508.0" stroke="#333" marker-start="url(#a)" marker-end="url(#a)"/>
+<text x="621.0" y="460.0" text-anchor="middle" font-size="13" fill="#222" transform="rotate(-90 621.0 460.0)">0.80 clear</text>
+<text x="242.0" y="502.0" text-anchor="start" font-size="11" fill="#b33">withers</text>
+<line x1="74.0" y1="412.0" x2="74.0" y2="700.0" stroke="#333" marker-start="url(#a)" marker-end="url(#a)"/>
+<text x="67.0" y="556.0" text-anchor="middle" font-size="13" fill="#222" transform="rotate(-90 67.0 556.0)">inside 2.40</text>
+<text x="288.0" y="697.6" text-anchor="start" font-size="11" fill="#222">head reaches the floor</text>
+<rect x="276.0" y="420.0" width="66.0" height="33.6" fill="#9cc3d5" stroke="#222" stroke-width="1" stroke-dasharray=""/>
+<text x="308.4" y="438.0" text-anchor="middle" font-size="11" fill="#222">vent</text>
+<rect x="390.0" y="420.0" width="66.0" height="33.6" fill="#9cc3d5" stroke="#222" stroke-width="1" stroke-dasharray=""/>
+<text x="422.4" y="438.0" text-anchor="middle" font-size="11" fill="#222">vent</text>
+<rect x="504.0" y="420.0" width="66.0" height="33.6" fill="#9cc3d5" stroke="#222" stroke-width="1" stroke-dasharray=""/>
+<text x="536.4" y="438.0" text-anchor="middle" font-size="11" fill="#222">vent</text>
+<text x="20.0" y="785.0" text-anchor="start" font-size="13" fill="#222">Footprint 5.50 m long: fits a 20 ft main-deck pallet (6.06 x 2.44 m) with room for restraint fittings.</text>
+<text x="20.0" y="805.0" text-anchor="start" font-size="13" fill="#222">The groom can reach both heads and both tails in flight. Liquid-tight floor pan. No exposed metal in the kick zone.</text>
+<text x="20.0" y="825.0" text-anchor="start" font-size="13" fill="#222">Needs structural testing, aviation approval and the airline's acceptance before any flight.</text>
+</svg>

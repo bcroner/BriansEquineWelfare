@@ -1,0 +1,333 @@
+{
+ "name": "Alaska salmon ride by road from Sumas WA",
+ "start": "2027-06-18",
+ "horses": 2,
+ "papers": [
+  {
+   "what": "Health certificate out",
+   "issued": "2027-06-14",
+   "valid_days": 30,
+   "needed_to": "Beaver Creek to Tok AK"
+  },
+  {
+   "what": "Health certificate home (new exam in Alaska)",
+   "issued": "2027-07-12",
+   "valid_days": 30,
+   "needed_to": "Cache Creek BC to Sumas WA"
+  },
+  {
+   "what": "Coggins test",
+   "issued": "2027-06-01",
+   "valid_days": 180,
+   "needed_to": "Cache Creek BC to Sumas WA"
+  }
+ ],
+ "windows": [
+  {
+   "what": "Trail open to horses",
+   "from": "2027-07-01",
+   "to": "2028-03-31",
+   "days": "ride"
+  },
+  {
+   "what": "Sockeye may be kept, Russian River",
+   "from": "2027-06-11",
+   "to": "2027-08-20",
+   "match": "Fish"
+  }
+ ],
+ "days": [
+  {
+   "type": "haul",
+   "what": "Sumas WA to Cache Creek BC",
+   "miles": 175,
+   "mph": 42,
+   "water_every_h": 4
+  },
+  {
+   "type": "haul",
+   "what": "Cache Creek to Quesnel",
+   "miles": 201,
+   "mph": 42,
+   "water_every_h": 4
+  },
+  {
+   "type": "haul",
+   "what": "Quesnel to Chetwynd",
+   "miles": 263,
+   "mph": 42,
+   "water_every_h": 4
+  },
+  {
+   "type": "rest",
+   "what": "Full day loose in a paddock"
+  },
+  {
+   "type": "haul",
+   "what": "Chetwynd to Fort St. John",
+   "miles": 81,
+   "mph": 42,
+   "water_every_h": 4
+  },
+  {
+   "type": "haul",
+   "what": "Fort St. John to Fort Nelson",
+   "miles": 236,
+   "mph": 42,
+   "water_every_h": 4
+  },
+  {
+   "type": "haul",
+   "what": "Fort Nelson to Muncho Lake",
+   "miles": 150,
+   "mph": 42,
+   "water_every_h": 4
+  },
+  {
+   "type": "rest",
+   "what": "Full day loose in a paddock"
+  },
+  {
+   "type": "haul",
+   "what": "Muncho Lake to Watson Lake",
+   "miles": 165,
+   "mph": 42,
+   "water_every_h": 4
+  },
+  {
+   "type": "haul",
+   "what": "Watson Lake to Whitehorse",
+   "miles": 272,
+   "mph": 42,
+   "water_every_h": 4
+  },
+  {
+   "type": "haul",
+   "what": "Whitehorse to Beaver Creek",
+   "miles": 281,
+   "mph": 42,
+   "water_every_h": 4
+  },
+  {
+   "type": "rest",
+   "what": "Full day loose in a paddock"
+  },
+  {
+   "type": "haul",
+   "what": "Beaver Creek to Tok AK",
+   "miles": 112,
+   "mph": 42,
+   "water_every_h": 4
+  },
+  {
+   "type": "haul",
+   "what": "Tok to Glennallen",
+   "miles": 139,
+   "mph": 42,
+   "water_every_h": 4
+  },
+  {
+   "type": "haul",
+   "what": "Glennallen to Palmer",
+   "miles": 145,
+   "mph": 42,
+   "water_every_h": 4
+  },
+  {
+   "type": "rest",
+   "what": "Full day loose in a paddock"
+  },
+  {
+   "type": "haul",
+   "what": "Palmer to Hope",
+   "miles": 130,
+   "mph": 42,
+   "water_every_h": 4
+  },
+  {
+   "type": "rest",
+   "what": "Recover at Hope; daily temperature checks"
+  },
+  {
+   "type": "rest",
+   "what": "Recover at Hope; daily temperature checks"
+  },
+  {
+   "type": "rest",
+   "what": "Recover at Hope; daily temperature checks"
+  },
+  {
+   "type": "ride",
+   "what": "Resurrection Pass Trail from Hope, out and back",
+   "miles": 10,
+   "loads": [
+    {
+     "horse": "Horse 1",
+     "mass_kg": 500,
+     "kg": 97
+    },
+    {
+     "horse": "Horse 2",
+     "mass_kg": 500,
+     "kg": 97
+    }
+   ]
+  },
+  {
+   "type": "ride",
+   "what": "Resurrection Pass Trail from Hope, out and back",
+   "miles": 12,
+   "loads": [
+    {
+     "horse": "Horse 1",
+     "mass_kg": 500,
+     "kg": 97
+    },
+    {
+     "horse": "Horse 2",
+     "mass_kg": 500,
+     "kg": 97
+    }
+   ]
+  },
+  {
+   "type": "haul",
+   "what": "Hope to Cooper Landing",
+   "miles": 50,
+   "mph": 42,
+   "water_every_h": 4
+  },
+  {
+   "type": "ride",
+   "what": "Resurrection Pass Trail from the south end, out and back",
+   "miles": 10,
+   "loads": [
+    {
+     "horse": "Horse 1",
+     "mass_kg": 500,
+     "kg": 97
+    },
+    {
+     "horse": "Horse 2",
+     "mass_kg": 500,
+     "kg": 97
+    }
+   ]
+  },
+  {
+   "type": "rest",
+   "what": "Fish the Russian River; horses graze"
+  },
+  {
+   "type": "rest",
+   "what": "Fish the Russian River; horses graze"
+  },
+  {
+   "type": "haul",
+   "what": "Cooper Landing to Palmer",
+   "miles": 142,
+   "mph": 42,
+   "water_every_h": 4
+  },
+  {
+   "type": "haul",
+   "what": "Palmer to Glennallen",
+   "miles": 145,
+   "mph": 42,
+   "water_every_h": 4
+  },
+  {
+   "type": "haul",
+   "what": "Glennallen to Tok",
+   "miles": 139,
+   "mph": 42,
+   "water_every_h": 4
+  },
+  {
+   "type": "rest",
+   "what": "Full day loose in a paddock"
+  },
+  {
+   "type": "haul",
+   "what": "Tok AK to Beaver Creek",
+   "miles": 112,
+   "mph": 42,
+   "water_every_h": 4
+  },
+  {
+   "type": "haul",
+   "what": "Beaver Creek to Whitehorse",
+   "miles": 281,
+   "mph": 42,
+   "water_every_h": 4
+  },
+  {
+   "type": "haul",
+   "what": "Whitehorse to Watson Lake",
+   "miles": 272,
+   "mph": 42,
+   "water_every_h": 4
+  },
+  {
+   "type": "rest",
+   "what": "Full day loose in a paddock"
+  },
+  {
+   "type": "haul",
+   "what": "Watson Lake to Muncho Lake",
+   "miles": 165,
+   "mph": 42,
+   "water_every_h": 4
+  },
+  {
+   "type": "haul",
+   "what": "Muncho Lake to Fort Nelson",
+   "miles": 150,
+   "mph": 42,
+   "water_every_h": 4
+  },
+  {
+   "type": "haul",
+   "what": "Fort Nelson to Fort St. John",
+   "miles": 236,
+   "mph": 42,
+   "water_every_h": 4
+  },
+  {
+   "type": "rest",
+   "what": "Full day loose in a paddock"
+  },
+  {
+   "type": "haul",
+   "what": "Fort St. John to Chetwynd",
+   "miles": 81,
+   "mph": 42,
+   "water_every_h": 4
+  },
+  {
+   "type": "haul",
+   "what": "Chetwynd to Quesnel",
+   "miles": 263,
+   "mph": 42,
+   "water_every_h": 4
+  },
+  {
+   "type": "haul",
+   "what": "Quesnel to Cache Creek",
+   "miles": 201,
+   "mph": 42,
+   "water_every_h": 4
+  },
+  {
+   "type": "rest",
+   "what": "Full day loose in a paddock"
+  },
+  {
+   "type": "haul",
+   "what": "Cache Creek BC to Sumas WA",
+   "miles": 175,
+   "mph": 42,
+   "water_every_h": 4
+  }
+ ]
+}

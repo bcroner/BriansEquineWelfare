@@ -1,0 +1,12 @@
+{
+ "_note": "Edit this file for your own horses and home, then run: python3 tools/make_trips.py && python3 tools/welfare.py",
+ "_horses": "One entry per horse; at least two. rider_kg is the rider's weight, or null if nobody rides that horse.",
+ "horses": [
+  {"name": "Horse 1", "mass_kg": 500, "withers_m": 1.60, "widest_m": 0.65, "nose_to_tail_m": 2.40, "rider_kg": 75},
+  {"name": "Horse 2", "mass_kg": 500, "withers_m": 1.60, "widest_m": 0.65, "nose_to_tail_m": 2.40, "rider_kg": 75}
+ ],
+ "tack_kg": 12, "gear_kg": 10,
+ "_home": "miles_to_border is the road distance from home to the Sumas, WA crossing. Long distances are split into days automatically.",
+ "home": {"name": "Sumas WA", "miles_to_border": 0},
+ "first_ride": "2027-07-08"
+}

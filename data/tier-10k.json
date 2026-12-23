@@ -1,0 +1,53 @@
+{
+ "tier": "$10.0K",
+ "revision": "0.1",
+ "priced_on": "2026-12-23",
+ "ceiling_per": "pair of horses, odd horse rounds up",
+ "ceiling_usd": 10000,
+ "monthly_fraction": 0.3333333333,
+ "sales_tax": 0.08,
+ "_note": "Allowances, not quotes. The horses are not included. Items: group, item, quantity per unit, unit $, life in years, unit. The unit is multiplied by the herd in data/config.json.",
+ "items": [
+  ["Fit and comfort", "Used trail saddle and pad, fitted to this horse by a saddle fitter", 1, 1250, 12, "horse"],
+  ["Fit and comfort", "Bitless or soft bridle, breakaway halter, long lead", 1, 130, 6, "horse"],
+  ["Fit and comfort", "Trail hoof boots, set of four, fitted", 1, 300, 2, "horse"],
+  ["Fit and comfort", "Waterproof turnout rug and cooler", 1, 190, 5, "horse"],
+  ["Fit and comfort", "Fly mask and fly sheet", 1, 60, 2, "horse"],
+  ["Learning to travel", "Trailer-loading lessons with a reward-based trainer", 4, 90, 50, "horse"],
+  ["Trailer kit", "Temperature, humidity and CO2 logger with cab alarm", 1, 220, 5, "trailer"],
+  ["Trailer kit", "Two cameras and cab monitor", 1, 280, 4, "trailer"],
+  ["Trailer kit", "Two 12 V fans, 100 Ah LiFePO4 battery, charger, wiring", 1, 620, 8, "trailer"],
+  ["Trailer kit", "Floor-level hay feeders", 2, 45, 5, "trailer"],
+  ["Trailer kit", "Strap-on wall, chest and corner pads", 1, 240, 6, "trailer"],
+  ["Trailer kit", "Spare-tire, jack, tire-pressure and extinguisher set", 1, 230, 8, "trailer"],
+  ["Water", "Food-grade tanks, 120 L total, pump, buckets", 1, 210, 8, "trailer"],
+  ["Checkpoint camp", "Electric corral: 80 m of twin tape, posts, solar energizer, ground rod", 1, 460, 6, "trailer"],
+  ["Checkpoint camp", "Highline with tree-saver straps and swivels (backup only)", 1, 140, 8, "group"],
+  ["Checkpoint camp", "Wind and rain shelter, 3 x 6 m, with ground anchors", 1, 320, 5, "trailer"],
+  ["Checkpoint camp", "Bear-resistant feed containers", 1, 220, 12, "horse"],
+  ["Checkpoint camp", "Lights, manure fork, bags, repair kit", 1, 110, 5, "group"],
+  ["Health", "First-aid kit assembled with your vet", 1, 280, 3, "group"],
+  ["Health", "Thermometer, stethoscope, weight tape, hoof tools", 1, 120, 8, "group"],
+  ["Health", "Horse heart-rate monitor", 1, 130, 4, "horse"],
+  ["Safety", "Satellite messenger", 1, 300, 5, "group"],
+  ["Safety", "Rider helmet and bear spray", 1, 140, 4, "rider"],
+  ["Safety", "Luggage scale, reflective gear", 1, 60, 6, "group"]
+ ],
+ "monthly": [
+  ["Board: herd turnout, shelter, hay always available", "horse", 700],
+  ["Farrier", "horse", 80],
+  ["Vet: wellness, vaccines, teeth, Coggins", "horse", 90],
+  ["Supplements, salt, bedding extras", "horse", 35],
+  ["Mortality and medical insurance", "horse", 60],
+  ["Saddle refits, bodywork, lessons", "horse", 45],
+  ["Emergency vet fund", "horse", 125.0]
+ ],
+ "alaska_trip_costs": [
+  ["Trailer rental", "trailer-day", 125],
+  ["Fuel, 10 mpg", "trailer-gallon", 4.5],
+  ["Overnight paddocks", "horse-night", 40],
+  ["Feed and bedding on the road", "horse-day", 12.5],
+  ["Vet exams and papers, both directions", "horse", 600],
+  ["Travel and medical cover", "horse", 200]
+ ]
+}

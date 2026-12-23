@@ -1,0 +1,7 @@
+{
+ "_note": "Planning allocations, not quotes. Each list must sum to the tier price.",
+ "T2 $1.00M": {"ceiling": 1000000, "lines": [["Track paddock, run-in shelters and quarantine paddock (leased land)",300000],["Two BEW-L2 trailers or one six-horse air-ride truck built to the standard, plus tow vehicles",330000],["Two BEW-A2 prototypes, engineering and approval work",150000],["Checkpoint kits, tack fitting and training for 10 horses",90000],["Emergency reserve and lifetime-care fund, first deposit",130000]]},
+ "T3 $100M": {"ceiling": 100000000, "lines": [["40 checkpoints a day's ride or haul apart",44000000],["Fleet of 30 climate-controlled trucks",15000000],["40 certified BEW-A2 stalls",6000000],["Two referral-level horse hospitals (partners)",16000000],["Training, research and published data",7000000],["Lifetime-care fund",12000000]]},
+ "T4 $10.0B": {"ceiling": 10000000000, "lines": [["Freighters fitted for BEW-A2 stalls, crews and ground stables",3600000000],["Two horse ships, only if the sea trial passes",1400000000],["1,500 checkpoints on four continents",2400000000],["Airport and seaport horse hotels, quarantine and hospitals",1500000000],["Lifetime-care fund",1100000000]]},
+ "T5 $1.00T": {"ceiling": 1000000000000, "lines": [["Continuous horse trails and land corridors",420000000000],["Checkpoints, water and grazing along them",180000000000],["Vet schools, hospitals and welfare research",150000000000],["Rescue and lifetime care for horses anywhere",200000000000],["Landmark trailhead and school, Alaska",50000000000]]}
+}
