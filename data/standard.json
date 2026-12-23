@@ -1,0 +1,11 @@
+{
+ "revision": "0.1",
+ "_basis": "E = published evidence or official guidance; P = proposed by this draft, needs a vet's and the owner's yes",
+ "horse": {"name": "reference riding horse", "mass_kg": 500, "withers_m": 1.60, "widest_m": 0.65, "nose_to_tail_m": 2.40},
+ "space": {"width_add_m": [0.40, "E"], "length_add_m": [0.40, "E"], "haynet_add_m": [0.50, "E"], "height_add_m": [0.75, "E"], "min_tie_m": [0.60, "E"], "ramp_max_deg": [20, "P"]},
+ "air": {"max_inside_c": [25, "E"], "vent_L_s_per_500kg": [142, "E"], "sensible_heat_W_per_500kg": [500, "P"], "co2_m3_h_per_500kg": [0.15, "P"]},
+ "journey": {"water_interval_h": [4, "E"], "stop_min": [30, "E"], "haul_day_max_h": [8, "P"], "flight_day_max_h": [18, "P"], "consecutive_haul_days": [3, "P"], "rest_h_before_ride_after_long_haul": [72, "P"]},
+ "riding": {"load_fraction": [0.20, "E"], "pack_fraction": [0.15, "E"], "miles_per_day": [15, "P"], "consecutive_ride_days": [3, "P"], "pulse_bpm": [64, "E"]},
+ "daily": {"forage_fraction_of_mass": [0.02, "P"], "water_L_per_500kg": [40, "P"]},
+ "min_horses": [2, "P"]
+}

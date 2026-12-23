@@ -1,0 +1,55 @@
+{
+ "name": "Ocean crossing by air (template)",
+ "start": "2027-05-03",
+ "horses": 2,
+ "papers": [],
+ "windows": [],
+ "days": [
+  {
+   "type": "haul",
+   "what": "Home to airport stable",
+   "miles": 150,
+   "mph": 42,
+   "water_every_h": 4
+  },
+  {
+   "type": "rest",
+   "what": "Rest and vet check at airport stable"
+  },
+  {
+   "type": "flight",
+   "what": "Load, fly, unload, clear the airport",
+   "hours": 16,
+   "water_every_h": 4
+  },
+  {
+   "type": "rest",
+   "what": "Arrival stable or quarantine"
+  },
+  {
+   "type": "rest",
+   "what": "Arrival stable or quarantine"
+  },
+  {
+   "type": "rest",
+   "what": "Arrival stable or quarantine"
+  },
+  {
+   "type": "ride",
+   "what": "First easy ride",
+   "miles": 6,
+   "loads": [
+    {
+     "horse": "Horse 1",
+     "mass_kg": 500,
+     "kg": 97
+    },
+    {
+     "horse": "Horse 2",
+     "mass_kg": 500,
+     "kg": 97
+    }
+   ]
+  }
+ ]
+}

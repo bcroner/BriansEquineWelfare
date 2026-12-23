@@ -1,0 +1,10 @@
+{
+ "L2": {"name": "BEW-L2 land trailer, two horses", "width": 2.30, "divider": 0.08, "stalls": 2, "length": 3.40, "height": 2.40, "front_aisle": 0.90, "floor_height": 0.45, "ramp_length": 1.75, "hay_in_stall": true},
+ "A2": {"name": "BEW-A2 air stall, two horses, 20 ft pallet", "width": 2.30, "divider": 0.08, "stalls": 2, "length": 3.40, "height": 2.40, "front_aisle": 1.20, "rear_aisle": 0.90, "floor_height": 0.51, "ramp_length": 1.75, "hay_in_stall": true},
+ "partition": {"rails": 3, "od_mm": 63.5, "wall_mm": 5.0, "span_m": 2.6, "yield_MPa": 240, "horses_leaning": 1, "dynamic_factor": 1.5},
+ "market": {
+  "Typical 2026 two-horse trailer (6 ft 9 in x 7 ft 6 in)": {"width": 2.057, "divider": 0.05, "stalls": 2, "length": null, "height": 2.286, "hay_in_stall": true},
+  "Air stall, two horses (business)": {"stall_width": 1.14, "stalls": 2, "length": 3.17, "height": 2.43, "hay_in_stall": true},
+  "Air stall, three horses (economy)": {"stall_width": 0.77, "stalls": 3, "length": 3.17, "height": 2.43, "hay_in_stall": true}
+ }
+}

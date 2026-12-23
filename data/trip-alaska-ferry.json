@@ -1,0 +1,27 @@
+{
+ "name": "Alaska by ferry from Bellingham (rejected)",
+ "start": "2027-06-25",
+ "horses": 2,
+ "papers": [],
+ "windows": [],
+ "days": [
+  {
+   "type": "haul",
+   "what": "On the ferry car deck, day 1",
+   "hours": 24,
+   "water_every_h": 8
+  },
+  {
+   "type": "haul",
+   "what": "On the ferry car deck, day 2",
+   "hours": 24,
+   "water_every_h": 8
+  },
+  {
+   "type": "haul",
+   "what": "On the ferry car deck, day 3",
+   "hours": 24,
+   "water_every_h": 8
+  }
+ ]
+}
